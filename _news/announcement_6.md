@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper accepted: "Flow-based Gaussian Splatting for Continuous-Scale Remote Sensing Image Super-Resolution" by **GRSL**.
+🎉 Paper accepted: "Flow-based Gaussian Splatting for Continuous-Scale Remote Sensing Image Super-Resolution" by **GRSL**.

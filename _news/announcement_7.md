@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper accepted: "Trajectory Drift Guides Dynamic Inference for Image Restoration" at **AAAI 2027**.
+🎉 Paper accepted: "Trajectory Drift Guides Dynamic Inference for Image Restoration" at **AAAI 2027**.

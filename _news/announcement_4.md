@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper accepted: "MapSR: Prompt-Driven Land Cover Map Super-Resolution via Vision Foundation Models" by **GRSL**.
+🎉 Paper accepted: "MapSR: Prompt-Driven Land Cover Map Super-Resolution via Vision Foundation Models" by **GRSL**.

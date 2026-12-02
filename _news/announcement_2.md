@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper accepted: "ChangeChat: An Interactive Model for Remote Sensing Change Analysis via Multimodal Instruction Tuning" at **ICASSP 2025**.
+🎉 Paper accepted: "ChangeChat: An Interactive Model for Remote Sensing Change Analysis via Multimodal Instruction Tuning" at **ICASSP 2025**.

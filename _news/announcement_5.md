@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper accepted: "Linearized Coupling Flow with Shortcut Constraints for One-Step Face Restoration" at **IEEE SMC 2026**.
+🎉 Paper accepted: "Linearized Coupling Flow with Shortcut Constraints for One-Step Face Restoration" at **IEEE SMC 2026**.
