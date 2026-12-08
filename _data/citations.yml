@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-02'
+  last_updated: '2026-12-08'
 papers:
   o4bZgbIAAAAJ:2P1L_qKh6hAC:
     citations: 1
@@ -14,11 +14,11 @@ papers:
     title: 'Afdn: Attention-based feedback dehazing network for uav remote sensing image haze removal'
     year: '2021'
   o4bZgbIAAAAJ:BqipwSGYUEgC:
-    citations: 23
+    citations: 24
     title: 'Latent diffusion, implicit amplification: Efficient continuous-scale super-resolution for remote sensing images'
     year: '2025'
   o4bZgbIAAAAJ:GnPB-g6toBAC:
-    citations: 13
+    citations: 14
     title: 'Deltavlm: Interactive remote sensing image change analysis via instruction-guided difference perception'
     year: '2026'
   o4bZgbIAAAAJ:M3NEmzRMIkIC:
@@ -38,7 +38,7 @@ papers:
     title: Cross-scale coupling network for continuous-scale image super-resolution
     year: '2022'
   o4bZgbIAAAAJ:YFjsv_pBGBYC:
-    citations: 51
+    citations: 52
     title: 'Diffusion-rscc: Diffusion probabilistic model for change captioning in remote sensing images'
     year: '2025'
   o4bZgbIAAAAJ:_Qo2XoVZTnwC:
@@ -54,7 +54,7 @@ papers:
     title: 'Sd-fb-gan: saliency-driven feedback gan for remote sensing image super-resolution reconstruction'
     year: '2020'
   o4bZgbIAAAAJ:hMod-77fHWUC:
-    citations: 18
+    citations: 19
     title: "Toward efficient and accurate remote sensing image\u2013text retrieval with a coarse-to-fine approach"
     year: '2024'
   o4bZgbIAAAAJ:iH-uZ7U-co4C:
