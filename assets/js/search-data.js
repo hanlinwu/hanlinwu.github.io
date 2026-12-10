@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-deltavlm-基于指令引导的遥感影像交互式变化分析",
+        },{id: "post-流匹配-从噪声到数据的八个交互实验",
+        
+          title: "流匹配：从噪声到数据的八个交互实验",
+        
+        description: "通过向量场、概率路径与双月牙模型训练，交互式理解流匹配如何把噪声变成数据。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/flow-matching-interactive/";
+          
+        },
+      },{id: "post-deltavlm-基于指令引导的遥感影像交互式变化分析",
         
           title: "DeltaVLM: 基于指令引导的遥感影像交互式变化分析",
         
