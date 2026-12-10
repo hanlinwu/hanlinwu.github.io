@@ -375,3 +375,9 @@
 {% if site.newsletter.enabled %}
   <script defer src="{{ '/assets/js/newsletter.js' | relative_url | bust_file_cache }}"></script>
 {% endif %}
+
+{% if page.flow_matching %}
+<script defer src="{{ '/assets/flow-matching/model-data.js' | relative_url | bust_file_cache }}"></script>
+<script defer src="{{ '/assets/flow-matching/tensorflow.min.js' | relative_url | bust_file_cache }}"></script>
+<script defer src="{{ '/assets/flow-matching/app.js' | relative_url | bust_file_cache }}"></script>
+{% endif %}

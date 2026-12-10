@@ -221,3 +221,7 @@
     crossorigin="anonymous"
   >
 {% endif %}
+
+{% if page.flow_matching %}
+<link rel="stylesheet" href="{{ '/assets/flow-matching/flow-matching.css' | relative_url | bust_file_cache }}">
+{% endif %}
