@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-08'
+  last_updated: '2026-12-12'
 papers:
   o4bZgbIAAAAJ:2P1L_qKh6hAC:
     citations: 1
@@ -20,6 +20,10 @@ papers:
   o4bZgbIAAAAJ:GnPB-g6toBAC:
     citations: 14
     title: 'Deltavlm: Interactive remote sensing image change analysis via instruction-guided difference perception'
+    year: '2026'
+  o4bZgbIAAAAJ:M05iB0D1s5AC:
+    citations: 0
+    title: Trajectory Drift Guides Dynamic Inference for Image Restoration
     year: '2026'
   o4bZgbIAAAAJ:M3NEmzRMIkIC:
     citations: 38
@@ -46,7 +50,7 @@ papers:
     title: Remote sensing image super-resolution via saliency-guided feedback GANs
     year: '2020'
   o4bZgbIAAAAJ:blknAaTinKkC:
-    citations: 65
+    citations: 68
     title: 'Changechat: An interactive model for remote sensing change analysis via multimodal instruction tuning'
     year: '2025'
   o4bZgbIAAAAJ:e5wmG9Sq2KIC:
