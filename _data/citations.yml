@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-12'
+  last_updated: '2026-12-13'
 papers:
   o4bZgbIAAAAJ:2P1L_qKh6hAC:
     citations: 1
@@ -50,7 +50,7 @@ papers:
     title: Remote sensing image super-resolution via saliency-guided feedback GANs
     year: '2020'
   o4bZgbIAAAAJ:blknAaTinKkC:
-    citations: 68
+    citations: 69
     title: 'Changechat: An interactive model for remote sensing change analysis via multimodal instruction tuning'
     year: '2025'
   o4bZgbIAAAAJ:e5wmG9Sq2KIC:
@@ -89,6 +89,6 @@ papers:
     title: Deformable alignment and scale-adaptive feature extraction network for continuous-scale satellite video super-resolution
     year: '2022'
   o4bZgbIAAAAJ:vV6vV6tmYwMC:
-    citations: 1
+    citations: 2
     title: Flow-based Gaussian Splatting for Continuous-Scale Remote Sensing Image Super-Resolution
     year: '2026'
