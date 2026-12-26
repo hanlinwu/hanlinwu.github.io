@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-22'
+  last_updated: '2026-12-26'
 papers:
   o4bZgbIAAAAJ:2P1L_qKh6hAC:
     citations: 1
@@ -50,7 +50,7 @@ papers:
     title: Remote sensing image super-resolution via saliency-guided feedback GANs
     year: '2020'
   o4bZgbIAAAAJ:blknAaTinKkC:
-    citations: 70
+    citations: 71
     title: 'Changechat: An interactive model for remote sensing change analysis via multimodal instruction tuning'
     year: '2025'
   o4bZgbIAAAAJ:e5wmG9Sq2KIC:
@@ -66,11 +66,11 @@ papers:
     title: "Toward efficient and accurate remote sensing image\u2013text retrieval with a coarse-to-fine approach"
     year: '2024'
   o4bZgbIAAAAJ:iH-uZ7U-co4C:
-    citations: 23
+    citations: 24
     title: Lightweight stepless super-resolution of remote sensing images via saliency-aware dynamic routing strategy
     year: '2023'
   o4bZgbIAAAAJ:isC4tDSrTZIC:
-    citations: 18
+    citations: 19
     title: Hierarchical feature aggregation and self-learning network for remote sensing image continuous-scale super-resolution
     year: '2021'
   o4bZgbIAAAAJ:k_IJM867U9cC:
@@ -84,8 +84,8 @@ papers:
   o4bZgbIAAAAJ:maZDTaKrznsC:
     citation_sources:
       o4bZgbIAAAAJ:ldfaerwXgEUC: 12
-      o4bZgbIAAAAJ:maZDTaKrznsC: 44
-    citations: 56
+      o4bZgbIAAAAJ:maZDTaKrznsC: 45
+    citations: 57
     title: Learning dynamic scale awareness and global implicit functions for continuous-scale super-resolution of remote sensing images
     year: '2023'
   o4bZgbIAAAAJ:r0BpntZqJG4C:
